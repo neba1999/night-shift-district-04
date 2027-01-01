@@ -1,0 +1,8 @@
+{
+  "name": "Remix Night Shift: District 04",
+  "description": "A compact night-time 3D city driving and drift time-trial game tuned for smooth performance on integrated laptop graphics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
