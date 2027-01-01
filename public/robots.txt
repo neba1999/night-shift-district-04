@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://night-shift-district-04-m2eb.vercel.app/sitemap.xml
